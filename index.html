@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050b08">
+<meta name="theme-color" content="#050914">
 <title>Redeem Code</title>
 
 <style>
@@ -14,7 +14,7 @@
 }
 
 body {
-  background: #050b08;
+  background: #050914;
   color: white;
   font-family: Arial, sans-serif;
   padding: 12px;
@@ -26,7 +26,7 @@ body {
 }
 
 .step {
-  color: #00ff88;
+  color: #00aaff;
   font-size: 14px;
   font-weight: bold;
   margin: 12px 0;
@@ -37,10 +37,10 @@ body {
   width: 100%;
   aspect-ratio: 16 / 9;
   background: #000;
-  border: 2px solid #00ff88;
+  border: 2px solid #008cff;
   border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 0 18px #00ff8830;
+  box-shadow: 0 0 18px #008cff50;
 }
 
 .video-box video {
@@ -52,7 +52,7 @@ body {
 
 h1 {
   text-align: center;
-  color: #00ff88;
+  color: #00aaff;
   font-size: 29px;
   margin: 17px 0 7px;
 }
@@ -64,55 +64,57 @@ h1 {
   margin-bottom: 15px;
 }
 
-/* PREMIUM GREEN REDEEM BUTTON */
+/* BLUE NEON REDEEM BUTTON */
 
 .get-btn {
   display: block;
   text-align: center;
   background: linear-gradient(
     120deg,
-    #00b85c,
-    #00ff88,
-    #00bd65
+    #005bdb,
+    #00aaff,
+    #0066ff
   );
-  color: #07150d;
+  color: #ffffff;
   text-decoration: none;
   font-weight: 1000;
   font-size: 21px;
   letter-spacing: 1px;
   padding: 18px 12px;
-  border: 2px solid #8affc1;
+  border: 2px solid #8bdcff;
   border-radius: 18px;
   margin: 18px 0 28px;
+  text-shadow: 0 0 8px #003c88;
   box-shadow:
-    0 0 12px #00ff88,
-    0 0 30px #00ff8866,
-    0 0 55px #00ff8833,
-    inset 0 0 12px #ffffff50;
-  animation: greenGlow 1.8s infinite alternate;
+    0 0 12px #008cff,
+    0 0 30px #008cff88,
+    0 0 55px #008cff44;
+  animation: blueGlow 1.8s infinite alternate;
 }
 
 .get-btn:hover {
   transform: scale(1.02);
 }
 
-@keyframes greenGlow {
+@keyframes blueGlow {
   from {
-    box-shadow: 0 0 10px #00ff88,
-                0 0 22px #00ff8855;
+    box-shadow:
+      0 0 10px #008cff,
+      0 0 22px #008cff55;
   }
   to {
-    box-shadow: 0 0 20px #00ff88,
-                0 0 45px #00ff8888;
+    box-shadow:
+      0 0 20px #008cff,
+      0 0 45px #008cff99;
   }
 }
 
 .card {
-  background: #09140e;
-  border: 1px solid #087d47;
+  background: #091323;
+  border: 1px solid #075aab;
   border-radius: 18px;
   padding: 16px;
-  box-shadow: 0 0 18px #00ff8810;
+  box-shadow: 0 0 18px #008cff15;
 }
 
 .product {
@@ -121,14 +123,14 @@ h1 {
   gap: 13px;
 }
 
-/* LOGO SIZE */
+/* LOGO LINK */
 
 .logo {
   width: 75px;
   height: 75px;
   object-fit: cover;
   border-radius: 15px;
-  border: 1px solid #00ff88;
+  border: 1px solid #00aaff;
 }
 
 h2 {
@@ -142,13 +144,13 @@ h2 {
 }
 
 .tag {
-  color: #00ff88;
+  color: #00aaff;
   font-size: 10px;
   font-weight: bold;
 }
 
 .rating {
-  color: #00ff88;
+  color: #00aaff;
   margin-top: 7px;
 }
 
@@ -160,8 +162,8 @@ h2 {
 }
 
 .stat {
-  background: #0d1d14;
-  border: 1px solid #145c39;
+  background: #0c1c32;
+  border: 1px solid #14518b;
   text-align: center;
   padding: 12px 4px;
   border-radius: 12px;
@@ -169,7 +171,7 @@ h2 {
 
 .stat b {
   display: block;
-  color: #00ff88;
+  color: #00aaff;
   font-size: 17px;
   margin-bottom: 5px;
 }
@@ -187,30 +189,51 @@ footer {
 }
 
 @media(max-width:500px) {
-  h1 { font-size: 30px; }
-  .logo { width: 85px; height: 85px; }
-  h2 { font-size: 23px; }
-  .product { gap: 13px; }
-  .get-btn { font-size: 20px; }
-  .card { padding: 18px; }
+  h1 {
+    font-size: 30px;
+  }
+
+  .logo {
+    width: 85px;
+    height: 85px;
+  }
+
+  h2 {
+    font-size: 23px;
+  }
+
+  .product {
+    gap: 13px;
+  }
+
+  .get-btn {
+    font-size: 20px;
+  }
+
+  .card {
+    padding: 18px;
+  }
 }
 </style>
 </head>
 
 <body>
+
 <div class="container">
 
   <div class="step">01 — WATCH</div>
 
   <div class="video-box">
+
     <video controls playsinline preload="metadata">
 
-      <!-- VIDEO LINK: CHANGE VIDEO URL HERE -->
+      <!-- VIDEO LINK: CHANGE HERE -->
       <source
-        src="https://www.image2url.com/r2/default/videos/1795519355222-f4c0d51e-df27-4f27-94ca-5c0bdc2d1e24.mp4"
+        src="https://makeiyphor.site/DiamondA"
         type="video/mp4">
 
     </video>
+
   </div>
 
   <h1>WATCH &amp; GET</h1>
@@ -219,11 +242,11 @@ footer {
     Watch the video and get your Redeem Code
   </p>
 
-  <!-- GET REDEEM CODE BUTTON LINK: CHANGE URL HERE -->
+  <!-- GET REDEEM CODE BUTTON LINK: CHANGE HERE -->
   <a
     href="https://nbrcuy.cyou?invCode=6YXHBD75&amp;pixel=1"
     class="get-btn">
-    GET REDEEM CODE
+    INSTALL
   </a>
 
   <div class="step">02 — GET CODE</div>
@@ -232,22 +255,28 @@ footer {
 
     <div class="product">
 
-      <!-- LOGO LINK: CHANGE LOGO URL HERE -->
+      <!-- LOGO LINK: CHANGE HERE -->
       <img
         class="logo"
-        src="https://www.image2url.com/r2/default/images/1798020865375-fbcc39d5-e567-486a-b03b-3b720febc228.png"
+        src="https://makeiyphor.site/Diamondpng"
         alt="Redeem Code Logo">
 
       <div>
-        <span class="tag">TRENDING · VERIFIED</span>
 
-        <h2>REDEEM CODE</h2>
+        <span class="tag">
+          TRENDING · VERIFIED
+        </span>
+
+        <h2>FREE DIAMONDS</h2>
 
         <p class="desc">
           Fast Access · Easy Steps · 24/7 Active
         </p>
 
-        <div class="rating">★★★★★ 4.9</div>
+        <div class="rating">
+          ★★★★★ 4.9
+        </div>
+
       </div>
 
     </div>
@@ -278,5 +307,6 @@ footer {
   </footer>
 
 </div>
+
 </body>
 </html>
